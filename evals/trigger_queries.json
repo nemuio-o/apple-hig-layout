@@ -1,0 +1,32 @@
+{
+  "skill": "apple-hig-layout",
+  "version": "2.4.1",
+  "should_trigger": {
+    "train": [
+      "AppleっぽくてAI感のないシンプルな製品紹介ページを作って",
+      "macOSのシステム設定みたいな落ち着いた設定画面UIを設計して",
+      "このLPの色数が多くてごちゃつくからモノクロ＋青1色で整えて",
+      "Liquid Glassを使ったスティッキーナビとスライド式セグメントコントロールを実装して",
+      "2カラムカードの高さが揃ってないからApple公式サイト風に直して"
+    ],
+    "validation": [
+      "Design a calm developer documentation site inspired by developer.apple.com",
+      "スマホでフォームのinputが縦に潰れてるから直して全体も洗練させて",
+      "Refactor this dark-mode dashboard to remove nested borders and rainbow chart colors"
+    ]
+  },
+  "should_not_trigger": {
+    "train": [
+      "Rustの非同期タスクのデッドロックを修正して",
+      "UnityのRPG向けネオンで派手なバトルHUDを作って",
+      "セールの赤と黄色が主張するチラシ風LPを作って",
+      "PostgreSQLのマイグレーションSQLを書いて",
+      "GitHub ActionsのCIキャッシュを高速化して"
+    ],
+    "validation": [
+      "Write a unit test suite in pytest for a REST API endpoint",
+      "レトロな8bitドット絵のブラウザゲームを作って",
+      "Excelのピボットテーブルで売上を集計して"
+    ]
+  }
+}

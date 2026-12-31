@@ -1,10 +1,10 @@
 ---
 name: apple-hig-layout
-description: Designs, builds, and audits Apple-caliber websites, editorial docs, and native-feeling macOS/iOS/iPadOS web apps grounded in Apple HIG (2025-2026 Liquid Glass and 8 Design Principles) and apple.com/jp anatomy. Use when creating, redesigning, polishing, or auditing Apple-style UIs, product pages, blogs, developer docs, or Liquid Glass navigation and controls.
+description: Designs, builds, and audits restrained, Apple-caliber websites, editorial docs, and native-feeling macOS/iOS/iPadOS web apps grounded in Apple HIG (Liquid Glass and the 8 Design Principles) and apple.com/jp anatomy. Use when creating, redesigning, polishing, or reviewing product pages, landing pages, blogs, developer docs, portfolios, dashboards, or minimal UIs—including implicit requests to remove AI-generated color/layout slop, align multi-column cards, refine Japanese typography, or build Liquid Glass navigation and tactile controls. Skip for loud promotional banners, game HUDs, or backend-only tasks.
 license: MIT
 metadata:
   author: nemuio-o
-  version: "2.4.0"
+  version: "2.4.1"
   source: "https://developer.apple.com/jp/design/human-interface-guidelines/getting-started"
 ---
 # apple-hig-layout
@@ -13,7 +13,7 @@ Build websites and apps with the restraint, optical precision, and spatial clari
 
 ## 1. Choose Surface Mode & Load References
 
-Classify the target screen before coding and load only the references you need:
+Classify the target screen before coding and load only the references needed:
 
 | Mode | Use For | Defaults (`VARIANCE / MOTION / DENSITY`) | Load Reference |
 | --- | --- | --- | --- |
@@ -21,8 +21,9 @@ Classify the target screen before coding and load only the references you need:
 | **Mode B: Native-Feel App** (`Operate`) | macOS/iOS/iPadOS apps, dashboards, media players, AI chat, settings | `2 / 3 / 7` (`8-32px` rhythm, `0ms` frequent actions) | `references/macos-app-anatomy.md` |
 | **Mode C: Editorial & Docs** (`Read`) | Newsroom indexes, blogs, API docs, knowledge bases | `3 / 2 / 5` (`680px` measure, `1.7-1.8` JP leading) | `references/apple-web-anatomy.md` |
 
-- Load `references/component-craft.md` when styling controls (hairlines, segmented controls, switches, sliders, overlay scrollbars, inputs, buttons, code blocks).
-- Load `references/motion-and-audit.md` when tuning animations or running the P0–P3 review.
+- Load `references/component-craft.md` only when styling controls (hairlines, segmented controls, switches, sliders, overlay scrollbars, inputs, buttons, code blocks).
+- Load `references/motion-and-audit.md` only when tuning animations or running the P0–P3 review.
+- Skip `references/` files that don't apply to the current task.
 
 ## 2. Pre-Code Plan (Brief, Before Writing Code)
 
